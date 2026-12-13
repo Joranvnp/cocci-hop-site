@@ -67,7 +67,7 @@ section{padding:72px 0}
 /* Appel à télécharger */
 .appel{text-align:center;padding-bottom:0}
 .appel .cadre{max-width:760px}
-.appel img{width:96px;height:96px;border-radius:22px;margin:0 auto 20px;box-shadow:0 10px 24px rgba(11,61,28,.25)}
+.appel .cadre>img{width:96px;height:96px;border-radius:22px;margin:0 auto 20px;box-shadow:0 10px 24px rgba(11,61,28,.25)}
 .appel h2{font-size:clamp(30px,4.4vw,44px);font-weight:900;color:var(--vert-nuit)}
 .appel p{color:var(--gris);margin:12px 0 26px}
 .appel .boutons{justify-content:center}
